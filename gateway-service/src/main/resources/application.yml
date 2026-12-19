@@ -1,7 +1,7 @@
 server:
   port: 8080
 
-  spring:
+spring:
     application:
       name: gateway-service
     data:
@@ -33,7 +33,7 @@ server:
             predicates:
               - Path=/api/problems/**
 
-  management:
+management:
     endpoints:
       web:
         exposure:
